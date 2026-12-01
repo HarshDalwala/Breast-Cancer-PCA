@@ -52,7 +52,7 @@ st.caption("Classification with Principal Component Analysis (PCA)")
 # Data Collection
 # ---------------------------------------------------------
 base_folder = Path(
-    r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 6 - Dimention reduction technique - breast cancer\Breast Cancer Wisconsin.csv"
+    r"Breast Cancer Wisconsin.csv"
 )
 
 # If the full path is unavailable, check the Python file's folder.
